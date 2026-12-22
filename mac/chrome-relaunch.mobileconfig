@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+	<key>PayloadIdentifier</key>
+	<string>local.chrome-update.relaunch</string>
+	<key>PayloadUUID</key>
+	<string>0E10AF48-2FD8-4B16-A2FF-B6545C04E3B2</string>
+	<key>PayloadDisplayName</key>
+	<string>Chrome 再起動通知</string>
+	<key>PayloadDescription</key>
+	<string>Chromeの更新後、再起動を促す通知を表示します。</string>
+	<key>PayloadScope</key>
+	<string>System</string>
+	<key>PayloadContent</key>
+	<array>
+		<dict>
+			<key>PayloadType</key>
+			<string>com.google.Chrome</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>PayloadIdentifier</key>
+			<string>local.chrome-update.relaunch.chrome</string>
+			<key>PayloadUUID</key>
+			<string>58E846A8-2871-4032-B918-4473E2AC1EB2</string>
+			<key>PayloadDisplayName</key>
+			<string>Google Chrome</string>
+			<!-- 1 = 推奨（閉じて先延ばし可） / 2 = 必須（期限後に強制再起動） -->
+			<key>RelaunchNotification</key>
+			<integer>1</integer>
+			<!-- 期限（ミリ秒）: 259200000 = 3日 -->
+			<key>RelaunchNotificationPeriod</key>
+			<integer>259200000</integer>
+		</dict>
+	</array>
+</dict>
+</plist>

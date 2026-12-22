@@ -1,0 +1,6 @@
+Windows Registry Editor Version 5.00
+
+; Removes only the two values set by install.reg
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome]
+"RelaunchNotification"=-
+"RelaunchNotificationPeriod"=-

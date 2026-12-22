@@ -1,0 +1,7 @@
+Windows Registry Editor Version 5.00
+
+; RelaunchNotification: 1 = recommended, 2 = required (forced relaunch at the deadline)
+; RelaunchNotificationPeriod: milliseconds in hex. 0f731400 = 259200000 = 3 days
+[HKEY_LOCAL_MACHINE\SOFTWARE\Policies\Google\Chrome]
+"RelaunchNotification"=dword:00000001
+"RelaunchNotificationPeriod"=dword:0f731400
